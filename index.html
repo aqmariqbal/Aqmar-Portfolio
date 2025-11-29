@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aqmar-Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    
+    <div id="progress-bar"></div>
+
+    <header class="header">
+        <a href="#home" class="logo">Aqmar.</a>
+        
+        <div class="menu-btn">
+            <i class="fas fa-bars"></i>
+        </div>
+
+        <nav class="navbar">
+            <a href="#home" class="nav-link">Home</a>
+            <a href="#about" class="nav-link">About</a>
+            <a href="#skill" class="nav-link">Skills</a>
+            <a href="#project" class="nav-link">Projects</a>
+            <a href="#work-experience" class="nav-link">Experience</a>
+            <!-- Changed to button with ID to trigger modal -->
+            <button id="open-contact-mobile" class="btn-contact-mobile">Get in Touch</button>
+        </nav>
+        
+        <div class="contact-link-desktop">
+
+            <button id="open-contact-desktop" class="btn-contact">Get in Touch</button>
+        </div>
+    </header>
+
+    <main>
+        <section class="section home-section" id="home">
+            <div class="home-text hidden">
+                <p class="pre-heading">Hello, I'm</p>
+                <h1>Aqmar Iqbal</h1>
+                <h2 class="sub-heading">Crafting <span class="highlight">Your Vision</span> into <span class="highlight">Impactful</span> Digital Solutions.</h2>
+                <div class="btn-group">
+                    <a href="#project" class="btn primary-btn">Explore Work</a>
+                    <a href="My Resume.pdf" target="_blank" class="btn secondary-btn">Resume</a>
+                </div>
+            </div>
+            
+            <div class="home-visual hidden delay-100">
+                <div class="image-wrapper">
+                    
+                    <img src="aqmar bg.jpg" alt="Aqmar Iqbal" class="profile-image">
+                    <div class="image-backdrop"></div>
+                </div>
+            </div>
+        </section>
+        
+        <section class="section content-section" id="about">
+            <h2 class="section-title hidden">01. About</h2>
+            <div class="about-grid hidden delay-100">
+                <div class="about-text">
+                    <h1>I am a <strong>Software developer</strong> with a passion for building applications that prioritize both <strong>efficiency</strong> and <strong>smooth user experience</strong>. My approach blends technical rigour with a human-centered design.</p>
+                    <p>I have spent the last 10 months honing my skills in web development and software development, always seeking ways to simplify complex processes and deliver measurable value.</h1>
+                </div>
+            </div>
+        </section>
+
+        <section class="section content-section" id="skill">
+            <h2 class="section-title hidden">02. Skillset</h2>
+            <div class="skills-container">
+                <div class="skill-group hidden delay-100">
+                    <h3><i class="fas fa-code"></i> Front End</h3>
+                    <ul>
+                        <li>HTML5 & CSS3 </li>
+                        <li>JavaScript (React)</li>
+                        <li>Figma</li>
+                    </ul>
+                </div>
+                <div class="skill-group hidden delay-200">
+                    <h3><i class="fas fa-server"></i> Back End</h3>
+                    <ul>
+                        <li>Node.js & Express</li>
+                        <li>Python (Flask)</li>
+                        <li>SQL & NoSQL</li>
+                    </ul>
+                </div>
+                <div class="skill-group hidden delay-300">
+                    <h3><i class="fas fa-tools"></i> DevOps & Tools</h3>
+                    <ul>
+                        <li>Git & GitHub Actions</li>
+                        <li>Vs code editor</li>
+                        <li>Jupyter notebook</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="section content-section" id="project">
+            <h2 class="section-title hidden">03. Key Projects</h2>
+            <div class="projects-list">
+                
+                <div class="project-card hidden delay-100">
+                    <div class="card-content">
+                        <h3 class="project-title">Weather app</h3>
+                        <p class="project-description">Fast, responsive weather app built with React, offering clear forecasts and a simple, user-friendly layout.</p>
+                        <div class="tech-tags">
+                            <span>Html & Css</span>
+                            <span>Js</span>
+                            <span>React</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://aqmar-weatherapp.netlify.app/" target="_blank" class="project-link">View Live <i class="fas fa-external-link-alt"></i></a>
+                            <a href="https://github.com/aqmariqbal/Weather-app" target="_blank" class="project-link secondary">GitHub <i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card hidden delay-200">
+                    <div class="card-content">
+                        <h3 class="project-title">Ethical Keylogger</h3>
+                        <p class="project-description">Ethical keylogger created to study keystroke behavior, enhance security awareness, and support authorized system testing..</p>
+                        <div class="tech-tags">
+                            <span>Python</span>
+                            <span>Pynput</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" target="_blank" class="project-link">View Live (not live yet) <i class="fas fa-external-link-alt"></i></a>
+                            <a href="https://github.com/aqmariqbal/Ethical-keylogger" target="_blank" class="project-link secondary">GitHub <i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section content-section" id="work-experience">
+            <h2 class="section-title hidden">04. Experience</h2>
+            <div class="timeline">
+                <div class="timeline-entry hidden delay-100">
+                    <span class="timeline-date">June 2025 - Aug 2025</span>
+                    <h3>Software Developer Intern @<strong>Dreamline Technologies</strong></h3>
+                    <p>Used dot net and php to help contribute in advertisement projects.</p>
+                </div>
+                <div class="timeline-entry hidden delay-200">
+                    <span class="timeline-date">June 2025- July 2025</span>
+                    <h3>Cybersecurity Intern @ <strong>Tamizhan Skills</strong></h3>
+                    <p>Made projects like python web scanner, port scanner and ethical keylogger.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2025 Aqmar Iqbal. Built with elegance and intent.</p>
+    </footer>
+    
+    <div id="contact-modal" class="modal-overlay">
+        <div class="modal-content">
+            <button class="modal-close" id="close-contact-modal"><i class="fas fa-times"></i></button>
+            <h3 class="modal-title">Get In Touch</h3>
+            <p class="modal-subtitle">I'm always open to new opportunities and collaborations.</p>
+            
+            <form id="contact-form">
+                <div class="form-group">
+                    <label for="name">Your Name</label>
+                    <input type="text" id="name" required placeholder="John Doe">
+                </div>
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" required placeholder="you@example.com">
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" rows="5" required placeholder="Tell me about your project..."></textarea>
+                </div>
+                <button type="submit" class="btn primary-btn modal-submit-btn">Send Message</button>
+                <div id="form-status" class="form-status"></div>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
